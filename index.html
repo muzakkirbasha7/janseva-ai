@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JanSeva AI — Sarkari Scheme Checker</title>
+<meta name="description" content="Speak in Hindi, find out which government schemes you are eligible for. No reading, no English, no forms.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="bg"></div>
+
+<div class="wrap">
+  <header>
+    <div class="logo">🇮🇳🎙️</div>
+    <h1>JanSeva <span class="grad">AI</span></h1>
+    <p class="tag">Boliye, hum batayenge — aap kin <b>sarkari schemes</b> ke hakdaar hain.<br>
+    <span class="tag-en">Speak in Hindi. We check your eligibility. No forms, no English needed.</span></p>
+  </header>
+
+  <!-- Screen 1: Start -->
+  <section class="panel" id="startScreen">
+    <h2>Kaise kaam karta hai?</h2>
+    <ol class="steps">
+      <li>🎙️ App Hindi me <b>8 aasan sawal</b> puchegi</li>
+      <li>🗣️ Aap <b>bol ke</b> jawab dijiye — ya button dabaiye</li>
+      <li>✅ App batayegi aap kin schemes ke liye <b>eligible</b> hain, kitna fayda milega, aur kahan apply karna hai</li>
+    </ol>
+    <button class="big-btn" id="startBtn">▶️ Shuru Karein</button>
+    <button class="ghost-btn" id="demoBtn">👀 Demo dekhein (bina bole)</button>
+    <p class="hint">Voice ke liye Chrome browser best hai. Mic na chale toh button se bhi pura kaam hoga.</p>
+  </section>
+
+  <!-- Screen 2: Questions -->
+  <section class="panel" id="questionScreen" hidden>
+    <div class="progress"><div id="progressBar"></div></div>
+    <p class="q-count" id="qCount"></p>
+    <h2 class="question" id="questionText"></h2>
+    <p class="question-en" id="questionEn"></p>
+
+    <button class="mic-btn" id="micBtn">🎙️ Bol ke jawab dein</button>
+    <p class="heard" id="heardText"></p>
+
+    <div class="options" id="optionsBox"></div>
+  </section>
+
+  <!-- Screen 3: Results -->
+  <section class="panel" id="resultScreen" hidden>
+    <h2 id="resultTitle"></h2>
+    <p class="result-sub" id="resultSub"></p>
+    <div id="schemeList"></div>
+    <button class="big-btn" id="restartBtn">🔄 Dobara check karein</button>
+    <p class="hint">Ye jaankari sirf margdarshan ke liye hai. Final eligibility sarkari daftar / official website par hi confirm hogi.</p>
+  </section>
+
+  <footer>
+    <p>Made for Bharat 🇮🇳 — har nagrik tak sarkari yojnaon ka fayda.</p>
+  </footer>
+</div>
+
+<script src="js/schemes.js"></script>
+<script src="js/voice.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
